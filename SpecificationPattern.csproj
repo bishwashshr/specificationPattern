@@ -7,6 +7,13 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Remove="src\Properties\**" />
+    <Content Remove="src\Properties\**" />
+    <EmbeddedResource Remove="src\Properties\**" />
+    <None Remove="src\Properties\**" />
+  </ItemGroup>
+
+  <ItemGroup>
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.15" />
   </ItemGroup>
 

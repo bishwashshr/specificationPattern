@@ -1,4 +1,4 @@
-namespace SpecificationPattern
+namespace SpecificationPattern.src
 {
     public class WeatherForecast
     {
